@@ -1,5 +1,5 @@
 As a user, I want to place ships, so my opponent can shoot at them.
-*In Board.java
+* In Board.java
     * Board()
     * placeShip()
     * getShips()
