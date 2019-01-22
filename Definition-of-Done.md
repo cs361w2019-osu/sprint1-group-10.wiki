@@ -1,6 +1,6 @@
 The functions below are fully implemented and functional.
 
-* Board.java
+* --Board.java--
     * Board()
     * placeShip()
     * attack()
