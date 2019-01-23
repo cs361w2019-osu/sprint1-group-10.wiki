@@ -1,6 +1,6 @@
 **As a user, I want to place ships, so my opponent can shoot at them.**
 * In Board.java
-    * Board() creates a 2D array that represents the board. The X axis should be represented by the numbers 1-10.
+    * Board() creates a 2D array that represents the board. The X axis should be represented by the numbers 1-10, and the Y axis the letters 'A'-'J'.
     * placeShip() places a ship object at the passed coordinate arguments by iterating right on the board until the passed ship object's length is hit. If isVertical, iterate down the board instead.
     * getShips() 
     * setShips() 
