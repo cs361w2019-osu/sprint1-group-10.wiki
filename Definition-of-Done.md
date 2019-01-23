@@ -1,4 +1,4 @@
-The functions below are fully implemented and functional.
+Our project will be considered done once the following files and functions are completed so that they perform the operations specified in the user stories.
 
 * --Board.java--
     * Board()
