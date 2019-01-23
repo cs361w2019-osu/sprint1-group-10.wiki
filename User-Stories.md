@@ -10,7 +10,11 @@
 * In Ship.java
     * Ship(String kind) defines ship types as an object with a corresponding length integer. Minesweepers have length 2, destroyers length 3, battleships length 4.
     * getOccupiedSquares()
-
+* In Game.java
+    * randRow()
+    * randCol()
+    *randVertical()
+  
 **As a user, I want to be able to take a guess at where my opponent’s battleships are, so I can sink them**
 * In Board.java
     * Board() Needs to initialise the attacks<>() and ships<>() lists.
