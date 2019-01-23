@@ -14,7 +14,7 @@
 **As a user, I want to be able to take a guess at where my opponent’s battleships are, so I can sink them**
 * In Board.java
     * Board() Needs to initialise the attacks<>() and ships<>() lists.
-    * attack() Needs to output a Result object based on weather an attack hit. This is determined by the list of ships in Board, and the list of attacks in Board.
+    * attack() Needs to output a Result object based on whether an attack hit. This is determined by the list of ships in Board, and the list of attacks in Board.
     * setAttacks()
     * getShips()
 * In Result.java
