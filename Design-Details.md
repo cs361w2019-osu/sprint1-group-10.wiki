@@ -16,7 +16,7 @@ Our target user is anyone who wants to play battleship. Hasbro's edition of the 
 
 Additionally, the app needs to appeal to those well above that age range too. To appeal to that wide range of users, we need to design the app to be as clean and unbiased as possible, while being as accessible as we can make it.
 
-Final Design
+*Final Design*
 
 - Blank State
 ![](https://i.imgur.com/unXpChF.jpg)
