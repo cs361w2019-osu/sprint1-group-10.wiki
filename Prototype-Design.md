@@ -24,6 +24,6 @@ Main design:
 ![Error](https://i.imgur.com/xgWjNnL.jpg?1)
 
 3. 
-![Blank](https://i.imgur.com/Ej7bHmG.jpg?2)
-![Regular](https://i.imgur.com/HSx6bqA.jpg?2)
-![Error](https://i.imgur.com/2WP1Jua.jpg?2)
+* ![Blank](https://i.imgur.com/Ej7bHmG.jpg?2)
+* ![Regular](https://i.imgur.com/HSx6bqA.jpg?2)
+* ![Error](https://i.imgur.com/2WP1Jua.jpg?2)
