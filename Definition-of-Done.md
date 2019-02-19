@@ -1,1 +1,1 @@
-Our project will be considered done once all of the issues in the sprint 2 milestones are complete. To their specification.
+Our project will be considered done once all of the issues in the sprint 3 issues are complete. To their specification.
