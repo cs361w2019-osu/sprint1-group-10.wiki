@@ -57,4 +57,4 @@
     * attack() needs to allow two clicks on the same square if the square is a Captain's quarters.
 
 **As a user, I want to be able to activate a sonar pulse to reveal a portion of the map.**
-*
+
