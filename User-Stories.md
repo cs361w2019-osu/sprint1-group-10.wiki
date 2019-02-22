@@ -44,3 +44,17 @@
 * In Result.java
     * getResult()
     * getShips()
+
+
+**As a user, I want to be able to shoot the Captain's Quarters twice to sink a Battleship or a Destroyer**
+*in Ship.java
+    * attack(int x, char y) needs to handle a hit on a Captain's quarters
+*in AtackStatus.java
+    * CAPHIT status should be listed.
+*in game.js
+    * markHits() needs to handle a hit on the Captain's quarters.
+*in Board.java
+    * attack() needs to allow two clicks on the same square if the square is a Captain's quarters.
+
+**As a user, I want to be able to activate a sonar pulse to reveal a portion of the map.**
+*
