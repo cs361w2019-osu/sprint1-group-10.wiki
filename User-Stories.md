@@ -45,6 +45,9 @@
     * getResult()
     * getShips()
 
+
+***Sprint 3***
+
 **As a user, I want to be able to shoot the Minesweeper's Captain's Quarters and sink the whole ship.**
 * in Board.java
     * attack() should be able to detect if a fired shot is a captain's quarter.
