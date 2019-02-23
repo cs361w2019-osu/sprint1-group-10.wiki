@@ -45,16 +45,32 @@
     * getResult()
     * getShips()
 
+**As a user, I want to be able to shoot the Minesweeper's Captain's Quarters and sink the whole ship.**
+* in Board.java
+    * attack() should be able to detect if a fired shot is a captain's quarter.
+    * If the attack lands on a minesweeper's captain's quarter, notify the user and sink the ship by iterating through the ship's squares.
+* in Ship.java
+    * attack() needs to handle a hit on a Captain's quarters
+* in AtackStatus.java
+    * A status CAPHIT should be added to handle a captain's hit.
+* in game.js
+    * markHits() needs to handle a hit on the captain's quarters.
+* in custom.css
+    * The css tag for differentiating a Captain's quarters should be added. 
 
 **As a user, I want to be able to shoot the Captain's Quarters twice to sink a Battleship or a Destroyer**
+* in Board.java
+    * attack() should be able to detect if a fired shot is a captain's quarter.
+    * If the attack lands on a captain's quarter, and it has not been hit, set it to hit and notify the user.
+    * If the captain's quarter has been hit, sink the rest of the ship.
 * in Ship.java
     * attack(int x, char y) needs to handle a hit on a Captain's quarters
 * in AtackStatus.java
-    * CAPHIT status should be listed.
+    * A status CAPHIT should be added to handle a captain's hit.
 * in game.js
     * markHits() needs to handle a hit on the Captain's quarters.
-* in Board.java
-    * attack() needs to allow two clicks on the same square if the square is a Captain's quarters.
+* in custom.css
+    * The css tag for differentiating a Captain's quarters should be added. 
 
 **As a user, I want to be able to activate a sonar pulse to reveal a portion of the map.**
 
