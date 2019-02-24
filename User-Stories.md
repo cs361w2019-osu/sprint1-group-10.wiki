@@ -77,3 +77,19 @@
 
 **As a user, I want to be able to activate a sonar pulse to reveal a portion of the map.**
 
+* In custom.css
+    * Add styling so that the user can see the result of a sonar pulse.
+* In game.js
+    * Add handling for a sonar attack so the front end can tell the back end to process a sonar attack
+* In ApplcationController.Java
+    * Modify the attack function so it can forward a sonar request
+* In AttackGameAction.java
+    * Add tracking for sonar so the game will know when to process a special sonar attack
+* In Board.java
+    * Add a sonar function that attacks in the correct pattern on the board
+    * Add a sonar helper function that hijacks the attack function to register sonar hits
+    * Modify attack so that it can handle sonar
+* In Game.java
+    * Modify the attack function to handle sonar attacks
+* In index.ftl.hmtl
+    * Add a checkbox so the user can toggle sonar attacks
