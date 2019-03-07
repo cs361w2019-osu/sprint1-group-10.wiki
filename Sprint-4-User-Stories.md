@@ -29,7 +29,7 @@ Conversation:
 * If a ship is already at the edge, it will not move
 * Ships cannot overlap
 * Can only move fleet twice, after sinking two enemy ships
-* Move is not reflected on users display
+* Movement is not reflected on users display
 
 Confirmation:
 
