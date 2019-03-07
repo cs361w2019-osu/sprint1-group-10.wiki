@@ -38,5 +38,8 @@ Confirmation:
 Card: As a battleship user, I want UI changes to reflect additional gameplay elements to that the game is more intuitive and easy to use.
 
 Conversation:
+* Addition of submarine ship selection, as well as if it is on the surface or submerged
+* Addition of fleet movement selection and the N,E,S,W options
+* Addition of space laser upgrade indicator
 
 Confirmation:
