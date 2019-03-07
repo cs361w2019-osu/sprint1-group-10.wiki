@@ -1,4 +1,4 @@
-1. Submarine
+# 1. Submarine
 
 Card: As a battleship user, I want to be able to place a submarine unit so that there is an additional interesting gameplay element.
 
