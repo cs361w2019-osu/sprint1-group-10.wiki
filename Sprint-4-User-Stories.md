@@ -7,7 +7,7 @@ Conversation:
 * If submerged, can be placed under any surface ship
 * Takes up 5 spaces and has an armored captain's quarters
 
-Confirmation:
+Confirmation: The user can place a submarine, either on the surface or submerged, and it is the correct shape with a captain's quarters
 
 2. Space laser
 
@@ -18,7 +18,7 @@ Conversation:
 * Can hit both a surface ship and the submarine at the same time
 * To activate, must sink at least one enemy ship
 
-Confirmation:
+Confirmation: The user can hit the enemy's submarine after sinking one of their ships.
 
 3. Fleet movement
 
@@ -31,7 +31,7 @@ Conversation:
 * Can only move fleet twice, after sinking two enemy ships
 * Movement is not reflected on users display
 
-Confirmation:
+Confirmation: The user can select fleet movement and enter N,E,S,W to move the fleet.  Ships do not "fall" over the edge and do not overlap.  The movement can only be performed after sinking two enemy ships.
 
 4. UI changes
 
@@ -42,4 +42,4 @@ Conversation:
 * Addition of fleet movement selection and the N,E,S,W options
 * Addition of space laser upgrade indicator
 
-Confirmation:
+Confirmation: All necessary UI elements are viewable and intuitive.
