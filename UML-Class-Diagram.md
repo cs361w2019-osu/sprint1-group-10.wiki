@@ -7,4 +7,4 @@ Final Draft (Zhidong Zhang,James Trotter,Alex York,Jonathan Rich)
 * State Diagram (After):
 
 * Sequence Diagram (After):
-![](https://i.imgur.com/5aAKxEg.jpg)
+![](https://i.imgur.com/iS3v4Js.jpg)
