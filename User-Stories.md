@@ -93,3 +93,19 @@
     * Modify the attack function to handle sonar attacks
 * In index.ftl.hmtl
     * Add a checkbox so the user can toggle sonar attacks
+
+
+*** Sprint 4 ***
+
+**As a user, I want to be able to place a sub under and above water.**
+* In game.js
+    * Add a button to place the sub
+    * Add a checkbox to toggle above/under water
+    * Modify place to show the shadow of the ship
+* In Board.java
+    * Modify place ship to hanlde underwater ships
+    * Modify attack to handle the sub CC
+* In Ship.java
+    *Modify place to handle sub
+* In Index.html
+    * Add button and chekcbox elements
