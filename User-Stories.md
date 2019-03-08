@@ -106,6 +106,6 @@
     * Modify place ship to hanlde underwater ships
     * Modify attack to handle the sub CC
 * In Ship.java
-    *Modify place to handle sub
+    * Modify place to handle sub
 * In Index.html
     * Add button and chekcbox elements
